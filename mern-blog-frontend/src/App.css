@@ -1,0 +1,454 @@
+/* --- Final Aesthetic Theme CSS --- */
+
+/* 1. Global Styles & Typography */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #f8f9fa; /* A slightly softer white */
+    color: #212529;
+}
+
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    max-width: 1100px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+    width: 100%;
+    box-sizing: border-box;
+    flex-grow: 1;
+}
+
+/* 2. Navbar */
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dee2e6;
+    padding: 1rem 1.5rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.navbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #212529;
+    text-decoration: none;
+}
+
+.navbar-logo {
+    height: 40px;
+    width: auto;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #495057;
+    font-weight: 500;
+    transition: color 0.2s ease-in-out;
+}
+
+.nav-links a:hover {
+    color: #0d6efd; /* Accent blue */
+}
+
+/* 3. Button Styles */
+.button {
+    padding: 0.8rem 1.2rem; 
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    transition: all 0.2s ease-in-out;
+    font-size: 1rem;
+}
+
+.button-primary {
+    background-color: #0d6efd; /* Accent blue */
+    color: #ffffff;
+    border-color: #0d6efd;
+}
+
+.button-primary:hover {
+    background-color: #0b5ed7; /* Darker accent blue */
+    border-color: #0b5ed7;
+    transform: translateY(-2px);
+}
+
+.button-secondary {
+    background-color: #e9ecef;
+    color: #212529;
+    border-color: #dee2e6;
+}
+
+.button-secondary:hover {
+    background-color: #dee2e6;
+}
+
+.button:disabled {
+    background-color: #e9ecef;
+    color: #6c757d;
+    border-color: #dee2e6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.button-full {
+    width: 100%;
+}
+
+/* 4. Card & Form Styles */
+.card {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 1.5rem;
+}
+
+.auth-card {
+    max-width: 420px;
+    margin: 2.5rem auto;
+}
+
+.auth-card h2, .card h2 {
+    margin-top: 0;
+    font-weight: 700;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.form-group label {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #495057;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 0.8rem 1rem;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Inter', sans-serif;
+    background-color: #949494; /* This light grey background is applied to all inputs */
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #86b7fe; /* Lighter accent blue */
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.25); /* Accent blue shadow */
+}
+
+.signup-prompt {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #495057;
+}
+
+.signup-prompt a {
+    color: #0d6efd; /* Accent blue */
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signup-prompt a:hover {
+    text-decoration: underline;
+}
+
+/* 5. Layout & Post Styles */
+.home-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 992px) {
+    .home-layout {
+        grid-template-columns: 2fr 1fr;
+    }
+}
+
+.post-list h2 {
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.post-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.post-card {
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+.post-card-link:hover .post-card {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.5rem;
+}
+
+.post-header h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.post-category, .post-category-full {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #0d6efd; /* Accent blue */
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+.post-meta {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 1rem;
+}
+
+.post-cover-image, .full-post-cover-image {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+.post-cover-image { height: 250px; }
+.full-post-cover-image { max-height: 400px; }
+
+
+/* 6. Single Post & Profile Page */
+.post-page-container, .profile-page-container, .create-post-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    color: #0d6efd; /* Accent blue */
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.full-post-card h1 {
+    margin-top: 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.post-content {
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.tags-container {
+    margin-top: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tag {
+    background-color: #e7f1ff; /* Light accent blue */
+    color: #0a58ca; /* Darker accent blue */
+    padding: 0.3rem 0.8rem;
+    border-radius: 9999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* 7. Action Buttons */
+.post-actions { display: flex; gap: 0.5rem; }
+.button-edit, .button-delete {
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+.button-edit { background-color: #6c757d; }
+.button-edit:hover { background-color: #5a6268; }
+.button-delete { background-color: #dc3545; }
+.button-delete:hover { background-color: #c82333; }
+
+.interaction-bar, .post-card-footer {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 1.5rem;
+}
+.post-card-footer { 
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e9ecef;
+}
+
+.like-section, .save-section {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.like-section span, .save-section span {
+    font-weight: 500;
+    color: #495057;
+    font-size: 0.9rem;
+}
+
+.button-like, .button-save {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: #495057;
+    padding: 0;
+}
+
+.button-like.liked { color: #dc3545; } /* Red for liked */
+.button-save.saved { color: #198754; } /* Green for saved */
+
+/* 8. Filters & Sidebar */
+.filters-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+}
+
+.search-input, .category-select {
+    padding: 0.8rem 1rem;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #f5f5f5;
+    color: black;
+}
+.search-input { flex-grow: 1; }
+.category-select { min-width: 180px; }
+
+.sidebar-card {
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+}
+
+.sidebar-card h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #e9ecef;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+
+.category-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.category-list-item {
+    padding: 0.5rem 0;
+    cursor: pointer;
+    font-weight: 500;
+    color: #495057;
+    transition: color 0.2s;
+}
+
+.category-list-item:hover {
+    color: #0d6efd; /* Accent blue */
+}
+
+/* 9. Utility & Messages */
+.error-message { color: #dc3545; text-align: center; font-size: 0.9rem; }
+.success-message { color: #198754; text-align: center; font-size: 0.9rem; }
+.post-divider { border: none; border-top: 1px solid #e9ecef; margin: 2rem 0; }
+
+/* 10. AI Assistant */
+.ai-assistant-box {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.ai-assistant-box h2 {
+    margin-top: 0;
+}
+
+.ai-assistant-box p {
+    margin-bottom: 1rem;
+    color: #495057;
+}
+
+/* Add to bottom of src/App.css */
+
+.test-credentials {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #495057;
+}
+
+.test-credentials p {
+    margin: 0.25rem 0;
+}
