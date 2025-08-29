@@ -33,7 +33,7 @@ const upload = multer({ storage: storage });
 
 
 // 5. CONNECT TO MONGODB
-mongoose.connect('process.env.MONGO_URI')
+mongoose.connect(process.env.MONGO_URI)
 .then(() => {
     console.log("MongoDB Atlas connected successfully.");
 })
